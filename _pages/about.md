@@ -44,12 +44,13 @@ My research interests include ***Robotics (Dextrous Manipulation), Gen AI, and E
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Four of our papers were accepted at **ICLR 2027** — [**EgoExplorer**](https://sage-physicalai.github.io/egoexplorer.github.io/), [**From Parts to Sim**](https://openreview.net/forum?id=DmH3HpzlV6), [**InternW0-Δ**](https://sage-physicalai.github.io/InternW0-Delta/), and [**R²-WAM**](https://kaipengfang.github.io/r2-wam/).
 - *2026.10*: &nbsp;🏆 Our paper [**Modular Representation Steering for Multi-Attribute LLM Alignment**](https://aclanthology.org/2026.emnlp-main.1469/) was nominated to the **Best Paper Committee** and received the **SAC Highlight Award** at EMNLP 2026
-- *2026.10*: &nbsp;🔥 [**EgoExplorer**](https://internrobotics.github.io/egoexplorer.github.io/) released [![](https://img.shields.io/github/stars/InternRobotics/EgoExplorer?style=social&label=Code+Stars)](https://github.com/InternRobotics/EgoExplorer)
+- *2026.10*: &nbsp;🔥 [**EgoExplorer**](https://sage-physicalai.github.io/egoexplorer.github.io/) released [![](https://img.shields.io/github/stars/Sage-PhysicalAI/EgoExplorer?style=social&label=Code+Stars)](https://github.com/Sage-PhysicalAI/EgoExplorer)
 - *2026.09*: &nbsp;🎉 Serve as an Area Chair for ICLR 2027 and ICML 2027
 - *2026.06*: &nbsp;💻 Host the CVPR2026 workshop on [**From Lab Demos to Daily Tasks: Embodied Intelligence in the Wild**](https://opendrivelab.com/cvpr2026/workshop)
-- *2026.04*: &nbsp;🔥 [**SIM1**](https://github.com/InternRobotics/SIM1) released [![](https://img.shields.io/github/stars/InternRobotics/SIM1?style=social&label=Code+Stars)](https://github.com/InternRobotics/SIM1)
-- *2026.01*: &nbsp;🔥 [**InternVLA-A1**](https://github.com/InternRobotics/InternVLA-A1) released [![](https://img.shields.io/github/stars/InternRobotics/InternVLA-A1?style=social&label=Code+Stars)](https://github.com/InternRobotics/InternVLA-A1)
+- *2026.04*: &nbsp;🔥 [**SIM1**](https://github.com/Sage-PhysicalAI/SIM1) released [![](https://img.shields.io/github/stars/Sage-PhysicalAI/SIM1?style=social&label=Code+Stars)](https://github.com/Sage-PhysicalAI/SIM1)
+- *2026.01*: &nbsp;🔥 [**InternVLA-A1**](https://github.com/Sage-PhysicalAI/SageVLA-A-series) released [![](https://img.shields.io/github/stars/Sage-PhysicalAI/SageVLA-A-series?style=social&label=Code+Stars)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
 - *2024.12*: &nbsp;🔥 [**SimGen**](https://metadriverse.github.io/simgen) released [![](https://img.shields.io/github/stars/MetaDriverse/SimGen?style=social&label=Code+Stars)](https://github.com/MetaDriverse/SimGen)
 - *2024.06*: &nbsp;💻 Host the CVPR2024 workshop on [**Autonomous Grand Challenge**](https://opendrivelab.com/challenge2024/)
 - *2024.03*: &nbsp;🔥 [**ELM**](https://github.com/OpenDriveLab/ELM) released [![](https://img.shields.io/github/stars/OpenDriveLab/ELM?style=social&label=Code+Stars)](https://github.com/OPenDriveLab/ELM)
@@ -73,19 +74,57 @@ My research interests include ***Robotics (Dextrous Manipulation), Gen AI, and E
 ## 🔥Highlighted Papers
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_egoexplorer.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_sage_dexman.gif' loading="lazy" decoding="async" alt="Dexterous manipulation with point flow and hand topology" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Sage-DexMan: Grounding Dexterous World Action Models in Physical Representations \\
+Chaojian Shi<sup>&#42;</sup>, Xulan Qiu<sup>&#42;</sup>, Hangxu Liu, Kaipeng Fang, Xuekun Jiang, Jinghao Yan, Jiafei Cao, Zhaoyang Lyu, Jiarong Xu<sup>†</sup>, <strong>Yunsong Zhou<sup>†</sup></strong> \\
+<a href="https://arxiv.org/abs/2612.24998"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+<a href="https://sage-physicalai.github.io/sage-dexman.github.io/"><img src="https://img.shields.io/badge/Project-white" alt="Project"></a>
+<a href="https://github.com/Sage-PhysicalAI/Sage-DexMan"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_dexsurvey.gif' loading="lazy" decoding="async" alt="Dexterous hands grasp and manipulate objects in simulation" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
+
+<details class="paper-authors"><summary><strong>Yunsong Zhou<sup>&#42;</sup></strong>, Kailin Li<sup>&#42;</sup>, Xiaosong Jia, …, Bin Zhao<sup>†</sup>, Weinan Zhang<sup>†</sup></summary>
+<strong>Yunsong Zhou<sup>&#42;</sup></strong>, Kailin Li<sup>&#42;</sup>, Xiaosong Jia, Xuekun Jiang, Hangxu Liu, Chaojian Shi, Kaipeng Fang, Jinchuan Shi, Kaifeng Zhang, Yunzhe Pan, Guanqi He, Xinyu Chen, Letian Wang, Jianyu Chen, Lixin Xu, Hongyang Li, Dong Wang, Lue Fan, Lixin Yang, Hongzi Zhu, Minyi Guo, Cewu Lu, Junchi Yan, Yugang Jiang, Zhaoxiang Zhang, Bin Zhao<sup>†</sup>, Weinan Zhang<sup>†</sup>
+</details>
+
+<a href="https://arxiv.org/abs/2612.24999"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+<a href="https://sage-physicalai.github.io/dexmanip_survey.github.io/"><img src="https://img.shields.io/badge/Project-white" alt="Project"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_egoexplorer.gif' loading="lazy" decoding="async" alt="EgoExplorer captures human movement and touch" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 EgoExplorer: A Vision-Motion-Touch Observatory for Human Loco-Manipulation In Situ \\
 **Yunsong Zhou<sup>&#42;†</sup>**, Xuekun Jiang<sup>&#42;</sup>, Haiqi Shen<sup>&#42;</sup>, Hangxu Liu, Chaojian Shi, Yujie Liu, Jingyuan Li, Haoran Yang, Jiafei Cao, Dongzhan Zhou, Dong Wang, Yao Mu, Chunhua Shen, Weinan Zhang<sup>†</sup> \\
 <a href="https://arxiv.org/abs/2610.18872"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://internrobotics.github.io/egoexplorer.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
-<a href="https://github.com/InternRobotics/EgoExplorer"><img src="https://img.shields.io/badge/Code-white"></a>
+<a href="https://sage-physicalai.github.io/egoexplorer.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://github.com/Sage-PhysicalAI/EgoExplorer"><img src="https://img.shields.io/badge/Code-white"></a>
 <a href="https://huggingface.co/datasets/InternRobotics/EgoExplorer"><img src="https://img.shields.io/badge/Dataset-blue"></a>
 
 </div>
 </div>
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_bapl.gif' loading="lazy" decoding="async" alt="Policy handoff boundaries and real robot manipulation" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+BAPL: Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation \\
+Kaipeng Fang<sup>&#42;</sup>, Yuhao Wang<sup>&#42;</sup>, Ji Zhang, <strong>Yunsong Zhou<sup>†</sup></strong>, Jingkuan Song, Lianli Gao<sup>†</sup> \\
+<a href="https://arxiv.org/abs/2611.32238"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+<a href="https://kaipengfang.github.io/bapl-agentic-manip/"><img src="https://img.shields.io/badge/Project-white" alt="Project"></a>
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='../assets/teaser_polar.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -99,30 +138,31 @@ Chaojian Shi, Renhong Huang, Xulan Qiu, Jiawei Zhou, **Yunsong Zhou** \\
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_internw0_delta.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_internw0_delta.gif' loading="lazy" decoding="async" alt="InternW0-Δ robot manipulation demonstrations" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data \\
+InternW0-Δ: An Embodied World Model Bridging Predictive Dynamics and Actions \\
 Xingyu Miao, Zizun Li, Baole Fang, Kaiwen Song, Tenghui Wang, Hanxue Zhang, Yating Wang, Xudong Li, Yuping He, Xueyuan Wei, Chao Gao, Xijie Yang, Yingxiang Xu, Kerui Ren, Wenqi Guo, Jianjun Zhou, Xinzhe Wang, Weiguang Zhao, Ni Yang, Zetao Cai, Yufei Xue, Hengjie Li, Zeyu He, Yuanzhen Zhou, Rong Fu, Jianyang Zhang, Siwei Cui, Fuxian Huang, **Yunsong Zhou**, Xing Gao, Yifei Yao, Qiaojun Yu, Kailin Li, Ming Zhou, Mu Huang, Xinyue Li, Wenze Cui, Bingqi Jiang, Xueyue Zhu, Junting Dong, Haoyu Guo, Tao Lu, Mulin Yu, Bowen Zhou, Bin Zhao, Tianfan Xue, Weinan Zhang, Chunhua Shen \\
 <a href="https://arxiv.org/abs/2609.31394"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://internrobotics.github.io/InternW0-Delta/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://sage-physicalai.github.io/InternW0-Delta/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://github.com/Sage-PhysicalAI/InternW0-Delta"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='../assets/teaser_sim1.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='../assets/teaser_sim1.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds \\
 **Yunsong Zhou<sup>&#42;†</sup>**, Hangxu Liu<sup>&#42;</sup>, Xuekun Jiang<sup>&#42;</sup>, Xing Shen<sup>&#42;</sup>, Yuanzhen Zhou, Hui Wang, Baole Fang, Yang Tian, Mulin Yu, Qiaojun Yu, Li Ma, Hengjie Li, Hanqing Wang, Jia Zeng, Jiangmiao Pang<sup>†</sup> \\
 <a href="https://arxiv.org/abs/2604.08544"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://internrobotics.github.io/sim1.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://sage-physicalai.github.io/sim1.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='../assets/teaser_forcevla2.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='../assets/teaser_forcevla2.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation \\
@@ -135,13 +175,13 @@ Yang Li, Hongru Jiang, Junjie Xia, Hongquan Zhang, Jinda Du, **Yunsong Zhou<sup>
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='../assets/teaser_InternVLA-A1.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='../assets/teaser_InternVLA-A1.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation \\
 Junhao Cai, Zetao Cai, Jiafei Cao, Yilun Chen, Zeyu He, Lei Jiang, Hang Li, Hengjie Li, Yang Li, Yufei Liu, Yanan Lu, Qi Lv, Haoxiang Ma, Jiangmiao Pang, Yu Qiao, Zherui Qiu, Yanqing Shen, Xu Shi, Yang Tian, Bolun Wang, Hanqing Wang, Jiaheng Wang, Tai Wang, Xueyuan Wei, Chao Wu, Yiman Xie, Boyang Xing, Yuqiang Yang, Yuyin Yang, Qiaojun Yu, Feng Yuan, Jia Zeng, Jingjing Zhang, Shenghan Zhang, Shi Zhang, Zhuoma Zhaxi, Bowen Zhou, Yuanzhen Zhou, **Yunsong Zhou**, Hongrui Zhu, Yangkun Zhu, Yuchen Zhu \\
 <a href="https://arxiv.org/abs/2601.02456"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://internrobotics.github.io/internvla-a1.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://sage-physicalai.github.io/internvla-a1.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
 
 </div>
 </div>
@@ -149,7 +189,17 @@ Junhao Cai, Zetao Cai, Jiafei Cao, Yilun Chen, Zeyu He, Lei Jiang, Hang Li, Heng
 
 ## Embodied AI
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='../assets/teaser_soma.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_from_parts_to_sim.gif' loading="lazy" decoding="async" alt="Fifteen input objects and their generated articulated assets" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets \\
+Xinyu Lian<sup>&#42;</sup>, Jian Mao<sup>&#42;</sup>, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, <strong>Yunsong Zhou</strong>, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu \\
+<a href="https://openreview.net/forum?id=DmH3HpzlV6"><img src="https://img.shields.io/badge/OpenReview-white" alt="OpenReview"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='../assets/teaser_soma.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation \\
@@ -160,10 +210,10 @@ Mu Huang, Hui Wang, Kerui Ren, Linning Xu, **Yunsong Zhou**, Mulin Yu, Bo Dai, J
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_r2wam.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_r2wam.gif' loading="lazy" decoding="async" alt="R²-WAM retains earlier manipulation skills" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Data-Free Continual Learning for World Action Model with Rectified Generative Replay \\
+R²-WAM: Data-Free Continual Learning for World Action Model with Rectified Generative Replay \\
 Kaipeng Fang, Hangxu Liu, Chaojian Shi, **Yunsong Zhou<sup>†</sup>**, Hongzi Zhu, Minyi Guo, Jingkuan Song, Lianli Gao<sup>†</sup> \\
 <a href="https://arxiv.org/abs/2610.18038"><img src="https://img.shields.io/badge/arXiv-white"></a>
 <a href="https://kaipengfang.github.io/r2-wam/"><img src="https://img.shields.io/badge/Project-white"></a>
@@ -171,13 +221,72 @@ Kaipeng Fang, Hangxu Liu, Chaojian Shi, **Yunsong Zhou<sup>†</sup>**, Hongzi Z
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_gauge.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_sagevla_a2.gif' loading="lazy" decoding="async" alt="SageVLA-A2 follows instructions across robot tasks" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
+
+<details class="paper-authors"><summary>Haoxiang Ma, Jiahao Jiang, Liqun He, …, <strong>Yunsong Zhou</strong>, …, Yao Mu, Weinan Zhang</summary>
+Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, <strong>Yunsong Zhou</strong>, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang
+</details>
+
+<a href="https://arxiv.org/abs/2612.06090"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+<a href="https://sage-physicalai.github.io/sagevla-a2/"><img src="https://img.shields.io/badge/Project-white" alt="Project"></a>
+<a href="https://github.com/Sage-PhysicalAI/SageVLA-A-series"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_labbench.gif' loading="lazy" decoding="async" alt="Bimanual wet-lab tasks from SAGE-LabBench" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
+
+<details class="paper-authors"><summary>Hongtao Zhang, Yili Tang, Jiarui Li, …, <strong>Yunsong Zhou</strong>, …, Jiafei Cao, Bin Zhao</summary>
+Hongtao Zhang, Yili Tang, Jiarui Li, Zhangrui Zhao, Qing Hu, Yuan Gao, Haoxiang Ma, Haotong Luan, Chaojian Shi, Quanli Xuan, Jiankun Ren, Xinyi Ye, Jin Dai, <strong>Yunsong Zhou</strong>, Dongzhan Zhou, Dong Wang, Zhigang Wang, Xing Gao, Kailin Li, Yang Li, Zhaoyang Lyu, Xiaoxu Xu, Xinyu Zhan, Yuxiang Zhou, Liqun He, Ziyan He, Jiaqi Liu, Weinan Zhang, Jiafei Cao, Bin Zhao
+</details>
+
+<a href="https://arxiv.org/abs/2612.01851"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_physical_ai.gif' loading="lazy" decoding="async" alt="Physical AI concepts and system architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Physical AI: Concepts, Techniques, and Challenges
+
+<details class="paper-authors"><summary>Weinan Zhang, Chunhua Shen, Tianfan Xue, …, <strong>Yunsong Zhou</strong>, …, Yiming Sun, Bowen Zhou</summary>
+Weinan Zhang, Chunhua Shen, Tianfan Xue, Bin Zhao, Bingqi Jiang, Zihan Guo, Zicai Cui, Yang Li, Ming Zhou, Xinyuan Chen, Lihe Ding, Xiao Chen, Yujin Wang, Shi Guo, Junting Dong, Tao Lu, Xing Shen, Haoyu Guo, Yao Mu, Haiyong Yu, Haoxiang Ma, Fuxian Huang, Qiaojun Yu, <strong>Yunsong Zhou</strong>, Kailin Li, Zirui Wang, Yufei Xue, Weishuai Zeng, Tao Huang, Zhigang Wang, Junli Liu, Pengyuan Wu, Pingrui Zhang, Haotian Wang, Dongzhan Zhou, Jiafei Cao, Feng Yuan, Xinyi Ye, Quanli Xuan, Mulin Yu, Shangding Gu, Kaiwen Song, Dong Wang, Jiarui Li, Kehui Liu, Zhongjie Jia, Dongjiang Li, Jiacheng Bao, Haoran Yang, Zhaoqing Chen, Yiming Sun, Bowen Zhou
+</details>
+
+<a href="https://arxiv.org/abs/2610.27045"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_internlab.jpg' loading="lazy" decoding="async" alt="Closed-world automation and open-world scientific discovery" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+InternLab: A Governed Network of Physically Intelligent Autonomous Laboratories for Open-world Scientific Discovery
+
+<details class="paper-authors"><summary>Yang Li, Ming Zhou, Dongzhan Zhou, …, <strong>Yunsong Zhou</strong>, …, Weinan Zhang, Bowen Zhou</summary>
+Yang Li, Ming Zhou, Dongzhan Zhou, Ziyuan Ma, Hao Wang, Chenxi Zeng, Dong Wang, <strong>Yunsong Zhou</strong>, Qiaojun Yu, Bingqi Jiang, Zhe Cao, Zhengbang Zhu, Zihan Guo, Xinyao Li, Delin Feng, Xiqian Yu, Yang Tang, Jingyuan Li, Jiafei Cao, Zhigang Wang, Qi Zhang, Linna Yin, Xudong Xu, Zhaoyang Lv, Kailin Li, Miao Tao, Duo An, Tianqun Lang, Shuangjia Zheng, Luyi Tian, Xin Chen, Yanyan Xu, Yao Mu, Xiaokang Yang, Fengming Shi, Shiquan Wang, Cewu Lu, Rui Wang, Zhaosheng Wang, Maoqing Yao, Guijin Wang, Xueming Li, Shuyi Zhang, Hao Zhou, Yuan Shen, Jingjing Zhang, Xujun Fu, Jinyu Meng, Tianfan Xue, Bin Zhao, Chunhua Shen, Lei Bai, Weinan Zhang, Bowen Zhou
+</details>
+
+<a href="https://zenodo.org/records/21535807"><img src="https://img.shields.io/badge/Paper-white" alt="Paper"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_gauge.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models \\
 Shuai Wang, Yaxin Feng, Xuekun Jiang, Shihan Tian, Ningyu Yan, Xing Shen, Chaoyang Lyu, Hui Wang, **Yunsong Zhou**, Hanqing Wang, Jiangmiao Pang, Yang Xiang, Xing Gao, Chunhua Shen, Weinan Zhang \\
 <a href="https://arxiv.org/abs/2608.05948"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://internrobotics.github.io/GAUGE/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://sage-physicalai.github.io/GAUGE/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://github.com/Sage-PhysicalAI/GAUGE"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
 
 </div>
 </div>
@@ -185,7 +294,7 @@ Shuai Wang, Yaxin Feng, Xuekun Jiang, Shihan Tian, Ningyu Yan, Xing Shen, Chaoya
 
 ## Mobile Vision
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='../assets/Nexus.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='../assets/Nexus.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Decoupled Diffusion Sparks Adaptive Scene Generation \\
@@ -197,7 +306,7 @@ Decoupled Diffusion Sparks Adaptive Scene Generation \\
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='../assets/SimGen.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='../assets/SimGen.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 SimGen: Simulator-conditioned Driving Scene Generation \\
@@ -208,7 +317,7 @@ SimGen: Simulator-conditioned Driving Scene Generation \\
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='../assets/ELM.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='../assets/ELM.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Embodied Understanding of Driving Scenarios \\
@@ -323,9 +432,21 @@ Monocular 3D Object Detection: An Extrinsic Parameter Free Approach \\
 </div>
 
 
+## Machine Learning
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2019</div><img src='../assets/teaser_geom.jpg' loading="lazy" decoding="async" alt="Layer-wise activation distance distributions" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+On Geometric Structure of Activation Spaces in Neural Networks \\
+Yuting Jia, Haiwen Wang, Shuo Shao, Huan Long, <strong>Yunsong Zhou</strong>, Xinbing Wang \\
+<a href="https://arxiv.org/abs/1904.01399"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+
+</div>
+</div>
+
 ## Projects
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR Challenge</div><img src='../assets/OpenScene.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR Challenge</div><img src='../assets/OpenScene.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 OpenScene: The large-scale dataset used for the End-to-End Driving and Predictive World Model tracks for the CVPR 2024 Autonomous Grand Challenge. \\
