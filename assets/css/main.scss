@@ -107,3 +107,43 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Show one author list at a time, with a native keyboard-accessible toggle. */
+.paper-authors > summary,
+.other-papers > summary {
+    cursor: pointer;
+}
+.paper-authors > summary {
+    color: #00369f;
+}
+.paper-authors .author-preview {
+    color: #333;
+}
+.paper-authors .author-count {
+    margin-left: .6em;
+    font-size: .85em;
+    white-space: nowrap;
+}
+.paper-authors[open] .author-preview {
+    display: none;
+}
+.paper-authors[open] .author-count {
+    margin-left: 0;
+}
+.paper-authors > summary:hover .author-count,
+.other-papers > summary:hover {
+    text-decoration: underline;
+}
+.other-papers > summary {
+    padding: 1em 0;
+    font-size: 1.15em;
+    font-weight: 600;
+    color: #00369f;
+    border-bottom: 1px solid #efefef;
+}
+/* Keep the venue label clear of the task lane at the top of the diagram. */
+.survey-stack .badge {
+    position: static;
+    display: table;
+    margin: 0 0 .5em;
+}
