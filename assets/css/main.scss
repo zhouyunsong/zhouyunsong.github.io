@@ -108,9 +108,13 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+.paper-award {
+    color: red;
+}
+
 /* Show one author list at a time, with a native keyboard-accessible toggle. */
 .paper-authors > summary,
-.other-papers > summary {
+.paper-group > summary {
     cursor: pointer;
 }
 .paper-authors > summary {
@@ -131,10 +135,10 @@ h1:before, .anchor:before {
     margin-left: 0;
 }
 .paper-authors > summary:hover .author-count,
-.other-papers > summary:hover {
+.paper-group > summary:hover {
     text-decoration: underline;
 }
-.other-papers > summary {
+.paper-group > summary {
     padding: 1em 0;
     font-size: 1.15em;
     font-weight: 600;

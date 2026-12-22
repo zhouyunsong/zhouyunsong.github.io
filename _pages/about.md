@@ -45,7 +45,7 @@ My research interests include ***Robotics (Dextrous Manipulation), Gen AI, and E
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉 Four of our papers were accepted at **ICLR 2027** — [**EgoExplorer**](https://sage-physicalai.github.io/egoexplorer.github.io/), [**From Parts to Sim**](https://openreview.net/forum?id=DmH3HpzlV6), [**InternW0-Δ**](https://sage-physicalai.github.io/InternW0-Delta/), and [**R²-WAM**](https://kaipengfang.github.io/r2-wam/).
-- *2026.10*: &nbsp;🏆 Our paper [**Modular Representation Steering for Multi-Attribute LLM Alignment**](https://aclanthology.org/2026.emnlp-main.1469/) was nominated to the **Best Paper Committee** and received the **SAC Highlight Award** at EMNLP 2026
+- *2026.10*: &nbsp;🏆 Our paper [**Modular Representation Steering for Multi-Attribute LLM Alignment**](https://aclanthology.org/2026.emnlp-main.1469/) was nominated to the <strong class="paper-award">Best Paper Committee</strong> and received the <strong class="paper-award">SAC Highlight Award</strong> at EMNLP 2026
 - *2026.10*: &nbsp;🔥 [**EgoExplorer**](https://sage-physicalai.github.io/egoexplorer.github.io/) released [![](https://img.shields.io/github/stars/Sage-PhysicalAI/EgoExplorer?style=social&label=Code+Stars)](https://github.com/Sage-PhysicalAI/EgoExplorer)
 - *2026.09*: &nbsp;🎉 Serve as an Area Chair for ICLR 2027 and ICML 2027
 - *2026.06*: &nbsp;💻 Host the CVPR2026 workshop on [**From Lab Demos to Daily Tasks: Embodied Intelligence in the Wild**](https://opendrivelab.com/cvpr2026/workshop)
@@ -119,21 +119,6 @@ EgoExplorer: A Vision-Motion-Touch Observatory for Human Loco-Manipulation In Si
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_from_parts_to_sim.gif' loading="lazy" decoding="async" alt="Fifteen input objects and their generated articulated assets" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
-
-<details class="paper-authors">
-  <summary><span class="author-preview">Xinyu Lian<sup>&#42;</sup>, Jian Mao<sup>&#42;</sup>, Wanshui Gan, …, <strong>Yunsong Zhou</strong>, …, Zhaoyang Lyu</span><span class="author-count">14 authors</span></summary>
-  Xinyu Lian<sup>&#42;</sup>, Jian Mao<sup>&#42;</sup>, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, <strong>Yunsong Zhou</strong>, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu
-</details>
-
-<a href="https://openreview.net/forum?id=DmH3HpzlV6"><img src="https://img.shields.io/badge/OpenReview-white" alt="OpenReview"></a>
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_internw0_delta.gif' loading="lazy" decoding="async" alt="InternW0-Δ robot manipulation demonstrations" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -190,46 +175,14 @@ SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasonin
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_labbench.gif' loading="lazy" decoding="async" alt="Bimanual wet-lab tasks from SAGE-LabBench" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
-
-<details class="paper-authors">
-  <summary><span class="author-preview">Hongtao Zhang, Yili Tang, Jiarui Li, …, <strong>Yunsong Zhou</strong>, …, Bin Zhao</span><span class="author-count">30 authors</span></summary>
-  Hongtao Zhang, Yili Tang, Jiarui Li, Zhangrui Zhao, Qing Hu, Yuan Gao, Haoxiang Ma, Haotong Luan, Chaojian Shi, Quanli Xuan, Jiankun Ren, Xinyi Ye, Jin Dai, <strong>Yunsong Zhou</strong>, Dongzhan Zhou, Dong Wang, Zhigang Wang, Xing Gao, Kailin Li, Yang Li, Zhaoyang Lyu, Xiaoxu Xu, Xinyu Zhan, Yuxiang Zhou, Liqun He, Ziyan He, Jiaqi Liu, Weinan Zhang, Jiafei Cao, Bin Zhao
-</details>
-
-<a href="https://arxiv.org/abs/2612.01851"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='../assets/teaser_polar.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Modular Representation Steering for Multi-Attribute LLM Alignment \\
 Chaojian Shi, Renhong Huang, Xulan Qiu, Jiawei Zhou, **Yunsong Zhou** \\
-<strong><span style='color:red'>SAC Highlight Award · Best Paper Committee Nominee</span></strong> \\
+<strong class="paper-award">SAC Highlight Award · Best Paper Committee Nominee</strong> \\
 <a href="https://aclanthology.org/2026.emnlp-main.1469/"><img src="https://img.shields.io/badge/Paper-white"></a>
 <a href="https://aclanthology.org/2026.emnlp-main.1469.pdf"><img src="https://img.shields.io/badge/PDF-white"></a>
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_gauge.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models
-
-<details class="paper-authors">
-  <summary><span class="author-preview">Shuai Wang, Yaxin Feng, Xuekun Jiang, …, <strong>Yunsong Zhou</strong>, …, Weinan Zhang</span><span class="author-count">15 authors</span></summary>
-  Shuai Wang, Yaxin Feng, Xuekun Jiang, Shihan Tian, Ningyu Yan, Xing Shen, Chaoyang Lyu, Hui Wang, <strong>Yunsong Zhou</strong>, Hanqing Wang, Jiangmiao Pang, Yang Xiang, Xing Gao, Chunhua Shen, Weinan Zhang
-</details>
-
-<a href="https://arxiv.org/abs/2608.05948"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://sage-physicalai.github.io/GAUGE/"><img src="https://img.shields.io/badge/Project-white"></a>
-<a href="https://github.com/Sage-PhysicalAI/GAUGE"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
 
 </div>
 </div>
@@ -246,17 +199,6 @@ SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds
 
 <a href="https://arxiv.org/abs/2604.08544"><img src="https://img.shields.io/badge/arXiv-white"></a>
 <a href="https://sage-physicalai.github.io/sim1.github.io/"><img src="https://img.shields.io/badge/Project-white"></a>
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='../assets/teaser_soma.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation \\
-Mu Huang, Hui Wang, Kerui Ren, Linning Xu, **Yunsong Zhou**, Mulin Yu, Bo Dai, Jiangmiao Pang \\
-<a href="https://arxiv.org/pdf/2602.02402"><img src="https://img.shields.io/badge/arXiv-white"></a>
-<a href="https://city-super.github.io/SoMA/"><img src="https://img.shields.io/badge/Project-white"></a>
 
 </div>
 </div>
@@ -293,8 +235,66 @@ InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipula
 </div>
 </div>
 
-<details class="other-papers" markdown="1">
+<details class="paper-group other-papers" markdown="1">
 <summary>Other Papers</summary>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../assets/teaser_from_parts_to_sim.gif' loading="lazy" decoding="async" alt="Fifteen input objects and their generated articulated assets" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
+
+<details class="paper-authors">
+  <summary><span class="author-preview">Xinyu Lian<sup>&#42;</sup>, Jian Mao<sup>&#42;</sup>, Wanshui Gan, …, <strong>Yunsong Zhou</strong>, …, Zhaoyang Lyu</span><span class="author-count">14 authors</span></summary>
+  Xinyu Lian<sup>&#42;</sup>, Jian Mao<sup>&#42;</sup>, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, <strong>Yunsong Zhou</strong>, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu
+</details>
+
+<a href="https://openreview.net/forum?id=DmH3HpzlV6"><img src="https://img.shields.io/badge/OpenReview-white" alt="OpenReview"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_labbench.gif' loading="lazy" decoding="async" alt="Bimanual wet-lab tasks from SAGE-LabBench" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
+
+<details class="paper-authors">
+  <summary><span class="author-preview">Hongtao Zhang, Yili Tang, Jiarui Li, …, <strong>Yunsong Zhou</strong>, …, Bin Zhao</span><span class="author-count">30 authors</span></summary>
+  Hongtao Zhang, Yili Tang, Jiarui Li, Zhangrui Zhao, Qing Hu, Yuan Gao, Haoxiang Ma, Haotong Luan, Chaojian Shi, Quanli Xuan, Jiankun Ren, Xinyi Ye, Jin Dai, <strong>Yunsong Zhou</strong>, Dongzhan Zhou, Dong Wang, Zhigang Wang, Xing Gao, Kailin Li, Yang Li, Zhaoyang Lyu, Xiaoxu Xu, Xinyu Zhan, Yuxiang Zhou, Liqun He, Ziyan He, Jiaqi Liu, Weinan Zhang, Jiafei Cao, Bin Zhao
+</details>
+
+<a href="https://arxiv.org/abs/2612.01851"><img src="https://img.shields.io/badge/arXiv-white" alt="arXiv"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_gauge.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models
+
+<details class="paper-authors">
+  <summary><span class="author-preview">Shuai Wang, Yaxin Feng, Xuekun Jiang, …, <strong>Yunsong Zhou</strong>, …, Weinan Zhang</span><span class="author-count">15 authors</span></summary>
+  Shuai Wang, Yaxin Feng, Xuekun Jiang, Shihan Tian, Ningyu Yan, Xing Shen, Chaoyang Lyu, Hui Wang, <strong>Yunsong Zhou</strong>, Hanqing Wang, Jiangmiao Pang, Yang Xiang, Xing Gao, Chunhua Shen, Weinan Zhang
+</details>
+
+<a href="https://arxiv.org/abs/2608.05948"><img src="https://img.shields.io/badge/arXiv-white"></a>
+<a href="https://sage-physicalai.github.io/GAUGE/"><img src="https://img.shields.io/badge/Project-white"></a>
+<a href="https://github.com/Sage-PhysicalAI/GAUGE"><img src="https://img.shields.io/badge/Code-white" alt="Code"></a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='../assets/teaser_soma.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation \\
+Mu Huang, Hui Wang, Kerui Ren, Linning Xu, **Yunsong Zhou**, Mulin Yu, Bo Dai, Jiangmiao Pang \\
+<a href="https://arxiv.org/pdf/2602.02402"><img src="https://img.shields.io/badge/arXiv-white"></a>
+<a href="https://city-super.github.io/SoMA/"><img src="https://img.shields.io/badge/Project-white"></a>
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='../assets/teaser_physical_ai.gif' loading="lazy" decoding="async" alt="Physical AI concepts and system architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -460,7 +460,8 @@ Monocular 3D Object Detection: An Extrinsic Parameter Free Approach \\
 
 </details>
 
-## Projects
+<details id="projects" class="paper-group" markdown="1">
+<summary>Projects</summary>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR Challenge</div><img src='../assets/OpenScene.gif' loading="lazy" decoding="async" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -472,6 +473,7 @@ OpenScene: The large-scale dataset used for the End-to-End Driving and Predictiv
 </div>
 </div>
 
+</details>
 
 <!-- # 📝 Publications 
 
